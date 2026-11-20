@@ -14,7 +14,12 @@ On a 24-task harness, a single agent got the verdict right on 17 of 24 (four fal
 |---|---|
 | [cc-output-cap](https://github.com/Marcello00921/cc-output-cap) | hook that trims large tool output to head and tail, full output on disk |
 | [cc-run-detached](https://github.com/Marcello00921/cc-run-detached) | runs long commands detached, state in a file, checked with short calls |
+| [cc-docs-fetch](https://github.com/Marcello00921/cc-docs-fetch) | downloads a docs site, section or GitHub repo into one Markdown file for end-to-end reading |
+| [cc-otel-sink](https://github.com/Marcello00921/cc-otel-sink) | tiny local OTLP/HTTP-JSON collector for Claude Code telemetry, standard library only |
+| [cc-quota-band](https://github.com/Marcello00921/cc-quota-band) | status line with context, weekly quota, daily pace, 5-hour window and session cost |
 | [cc-windows-guards](https://github.com/Marcello00921/cc-windows-guards) | `PreToolUse` guards against recursive deletes and kill-by-name |
+
+Also: [renomeia-nf](https://github.com/Marcello00921/renomeia-nf), an offline CLI that renames Brazilian NF-e/NFS-e and boleto PDFs by their content (dry-run by default).
 
 The same setup, written up for Brazilian developers: [Claude Code field guide (PT-BR)](https://guia-claude-code-8r2.pages.dev/).
 
@@ -32,7 +37,7 @@ The same setup, written up for Brazilian developers: [Claude Code field guide (P
 
 #### Standards
 
-National Expert, Brazilian AI committee (ABNT/CB-021/CE 021 005 042).
+National Expert, Brazilian AI committee (ABNT/CB-021/CE 021 005 042), mirror of ISO/IEC JTC 1/SC 42.
 
 **Stack:** Python, FastAPI, Postgres/Supabase, React/TypeScript/Vite, Claude Code subagents and workflows, RF-DETR, OWLv2, OC-SORT, PPO, GNNs, real-time speech-to-speech.
 
