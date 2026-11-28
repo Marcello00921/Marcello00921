@@ -21,7 +21,7 @@ On a 24-task harness, a single agent got the verdict right on 17 of 24 (four fal
 
 Also: [renomeia-nf](https://github.com/Marcello00921/renomeia-nf), an offline CLI that renames Brazilian NF-e/NFS-e and boleto PDFs by their content (dry-run by default).
 
-The same setup, written up for Brazilian developers: [Claude Code field guide (PT-BR)](https://guia-claude-code-8r2.pages.dev/).
+The same setup, written up for Brazilian developers: [Claude Code field guide (PT-BR)](https://guia.agrodocai.com.br/).
 
 #### Dataset
 
