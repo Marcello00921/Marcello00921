@@ -8,6 +8,7 @@ Automatizo processos com agentes de IA e tento deixá-los cada vez mais intelige
 
 - **[Would you have caught me?](https://marcello00921.github.io/would-you-have-caught-me/?o=gh)** Six real statements my AI made in one day of work. Some were wrong. You decide which ones you would have checked.
 - **[11,139 agent calls in 51 days](https://marcello00921.github.io/)**, drawn hour by hour, with the 672 that did not finish and the 445 that were refused.
+- **[One hour of cache, two opposite answers](https://marcello00921.github.io/essays/one-hour-cache-for-subagents/)**: the same Claude Code setting would have cut cache costs by 23% for one group of my subagents and raised them by 32% for another.
 - **[Two broken links in the llms.txt of OpenAI's Agents SDK](https://github.com/openai/openai-agents-python/issues/7029)**: I reported them, and a maintainer [fixed them the same day](https://github.com/openai/openai-agents-python/pull/7031).
 - **[A Claude Code hook that times out lets the command run](https://github.com/anthropics/claude-code/issues/120321#issuecomment-8059080576)**: measured, with the setting that blocks it instead.
 
