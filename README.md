@@ -14,13 +14,13 @@ Automatizo processos com agentes de IA e tento deixá-los cada vez mais intelige
 
 #### Fixes accepted by other projects
 
-- **[docx](https://github.com/dolanmiu/docx/pull/4187)**: list numbers such as 1.1, (a) and Art. 1º, in a web page saved from Word, turned into bullets. The maintainer corrected three cases my patch got wrong. Merged for 9.24.0.
+- **[docx](https://github.com/dolanmiu/docx/pull/4187)**: list numbers such as 1.1, (a) and Art. 1º, in a web page saved from Word, turned into bullets. The maintainer corrected three cases my patch got wrong. Out in 9.24.0.
 - **[planning-with-files](https://github.com/OthmanAdi/planning-with-files/pull/443)**: a plan named "Relatório de Inspeção" became `relat-rio-de-inspe-o`. Now it is `relatorio-de-inspecao`. The maintainer added Vietnamese letters, a PowerShell fallback and protection for names that collide. Out in v3.37.4.
 - **[unstructured](https://github.com/Unstructured-IO/unstructured/pull/5096)**: the title of a form section came out glued to the next words, as in "Shipping addressStreet and number". The maintainer's review found two things my first version broke, and I fixed both before the merge.
 - **[go-pix](https://github.com/fonini/go-pix/pull/19)**: a long key plus a long description gave a broken Pix code and no error. Now it returns an error. Out in v1.1.3.
 - **[duckdb-web](https://github.com/duckdb/duckdb-web/pull/8101)**: five of the 17 links in DuckDB's llms.txt returned 404.
 
-I write these with Claude, and each pull request says so.
+They were written with Claude, and each pull request says so.
 
 #### Tools that came out of it
 
